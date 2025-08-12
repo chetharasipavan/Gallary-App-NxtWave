@@ -1,0 +1,82 @@
+/* Write your code here. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  height: 100vh;
+  padding: 10%;
+  padding-top: 10%;
+  margin-top: 0%;
+}
+
+.image {
+  width: 70%;
+  height: 60vh;
+  margin-top: 0%;
+}
+
+.heading {
+  font-family: 'Roboto';
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.description {
+  font-family: 'Roboto';
+  font-weight: 400;
+  color: #64748b;
+}
+
+.thumbnail-list {
+  display: flex;
+  flex-direction: row;
+  gap: 5%;
+  list-style: none;
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  .image {
+    height: 50vh;
+    width: 100%;
+  }
+
+  .heading {
+    font-size: 5vw;
+  }
+
+  .description {
+    font-size: 3vw;
+  }
+  .thumbnail-list {
+    flex-wrap: wrap;
+  }
+}
+
+@media (min-width: 768px) {
+  .image {
+    height: 50vh;
+    width: 100%;
+  }
+
+  .heading {
+    font-size: 3vw;
+  }
+
+  .description {
+    font-size: 2vw;
+  }
+
+  .thumbnail-list {
+    flex-wrap: wrap;
+  }
+}

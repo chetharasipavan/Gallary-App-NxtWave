@@ -1,0 +1,37 @@
+.thumbnail-list-item {
+  display: inline-block;
+  margin: 0px;
+}
+
+.thumbnail-button {
+  background: none;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.thumbnail {
+  margin-bottom: 5%;
+  height: auto;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+  border: none;
+  display: block;
+}
+
+.active {
+  opacity: 1;
+}
+
+@media (max-width: 767px) {
+  .thumbnail {
+    width: 7vw;
+  }
+}
+
+@media (min-width: 768px) {
+  .thumbnail {
+    width: 5vw;
+  }
+}
